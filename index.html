@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portofolio | Adriansyah Egy Saputro</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#beranda" data-nama>Adriansyah Egy Saputro</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#Pendidikan">Pendidikan</a><a href="#karya">Kegiatan</a><a href="#faq">Tanya jawab</a><a href="#kontak">Kontak</a></nav>
+  <button id="tema">Mode gelap</button>
+</header>
+<main>
+<section id="beranda" class="hero">
+  <div class="intro">
+    <p>Halo, saya<br><span data-nama>Adriansyah Egy Saputro</span></p>
+    <h1>Mahasiswa<br>Universitas Teknologi Yogyakarta.</h1>
+    <p class="desc">Portofolio</p>
+    <a class="btn" href="#karya">Open</a>
+  </div>
+  <img src="assets/foto.webp" width="900" height="1200" alt="Foto pemilik portofolio berkemeja putih dan berdasi hitam">
+</section>
+<section id="Pendidikan">
+  <h2>Pendidikan</h2>
+  <div class="cols">
+    <article><h3>2013 - 2019</h3><p>SDN 1 Sliyeg Lor.</p></article>
+    <article><h3>2019 - 2022</h3><p>SMPN 3 Jatibarang.</p></article>
+    <article><h3>2022 - 2025</h3><p>SMKN 1 Jatibarang.</p></article>
+  </div>
+</section>
+<section id="karya">
+  <h2>Kegiatan Yang Pernah Di Ikuti</h2>
+  <p>Sertifikat kegiatan.</p>
+  <div class="slider" tabindex="0" role="region" aria-label="Sertifikat, geser ke samping">
+    <figure><img src="assets/sertifikat-1.jpg" alt="Sertifikat Future Entrepreneur Summit 2025"><figcaption>Peserta Future Entrepreneur Summit, 14 Desember 2025</figcaption></figure>
+    <figure><img src="assets/sertifikat-2.jpg" alt="Sertifikat Fundamental Public Speaking Training"><figcaption>Peserta Fundamental Public Speaking Training, 14 Desember 2025</figcaption></figure>
+    <figure><img src="assets/sertifikat-3.jpg" alt="Sertifikat Improvement Softskill Webinar"><figcaption>Peserta Improvement Softskill Webinar, 23 November 2025</figcaption></figure>
+    <figure><img src="assets/sertifikat-4.jpg" alt="Sertifikat Futurepreneur National Competition"><figcaption>Partisipasi Futurepreneur National Competition, 2025</figcaption></figure>
+    <figure><img src="assets/sertifikat-5.jpg" alt="Sertifikat International Youth Innovation Summit Selection Program 2025"><figcaption>Peserta International Youth Innovation Summit Selection Program, 2025</figcaption></figure>
+    <figure><img src="assets/sertifikat-6.jpg" alt="Sertifikat UKM Olahraga Runniversary"><figcaption>Peserta UKM Olahraga Runniversary, 24 Mei 2026</figcaption></figure>
+  </div>
+</section>
+<section id="faq">
+  <h2>Tanya jawab</h2>
+  <details><summary>Proyek apa yang bisa dibantu?</summary><p>Halaman profil dan landing page.</p></details>
+  <details><summary>Teknologi apa yang dipakai?</summary><p>HTML, CSS, dan JavaScript.</p></details>
+</section>
+<section id="kontak">
+  <h2>Kirim pesan</h2>
+  <p>Formulir ini simulasi: pesan tidak dikirim atau disimpan.</p>
+  <form id="form" novalidate>
+    <label>Nama<input name="nama" autocomplete="name"></label><small></small>
+    <label>Email<input name="email" type="email" autocomplete="email"></label><small></small>
+    <label>Pesan<textarea name="pesan" rows="4"></textarea></label><small></small>
+    <button class="btn">Kirim pesan</button>
+    <p id="hasil" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><p>© <span id="tahun"></span> <span data-nama>Nama Kamu</span></p><p><a href="https://github.com/egysss10-boop" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.instagram.com/egyadriansyah?evlk=MTQ4eDVnOTF5b3l1eQ==" target="_blank" rel="noopener">Instagram</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>
